@@ -1,9 +1,8 @@
-
 # Portfolio Website 🌐
 
 A personal portfolio website built to showcase my projects, technical skills, and experience as an aspiring **AI Engineer and Full-Stack Developer**.
 
-The website provides an overview of my background, highlights my development projects, and gives visitors an easy way to explore my work and get in touch.
+The site offers a clear overview of my background, highlights my development projects, and gives visitors an easy way to explore my work and get in touch.
 
 🔗 **Live Website:** [View Portfolio](https://portfolio-website-kappa-sepia-22.vercel.app/)
 
@@ -11,11 +10,11 @@ The website provides an overview of my background, highlights my development pro
 
 ## ✨ Features
 
-- **About Me:** Introduction and professional background.
+- **About Me:** A concise introduction to my professional background.
 - **Project Showcase:** A dedicated section highlighting my development projects.
-- **Skills Overview:** Display of technical skills and technologies.
-- **Contact Section:** A way for visitors and recruiters to connect with me.
-- **Downloadable Resume:** Allows visitors to download my resume.
+- **Skills Overview:** A clear display of my technical skills and technologies.
+- **Contact Section:** A direct way for visitors and recruiters to connect with me.
+- **Downloadable Resume:** One-click access to download my resume.
 
 ---
 
@@ -31,7 +30,7 @@ The website provides an overview of my background, highlights my development pro
 | Technology | Purpose |
 |---|---|
 | HTML5 | Website structure and content |
-| CSS3 | Styling and layout |
+| CSS3 | Styling and responsive layout |
 | JavaScript | Interactive functionality |
 | Vercel | Website deployment and hosting |
 
@@ -40,6 +39,12 @@ The website provides an overview of my background, highlights my development pro
 ## 🚀 Getting Started
 
 Follow these steps to run the portfolio website locally.
+
+### Prerequisites
+
+- A modern web browser (Chrome, Firefox, Edge, or Safari)
+- [Git](https://git-scm.com/) installed on your machine
+- *(Optional)* [VS Code](https://code.visualstudio.com/) with the Live Server extension
 
 ### 1. Clone the Repository
 
@@ -57,7 +62,7 @@ cd <project-folder>
 
 Open `index.html` in your browser.
 
-If you use VS Code, you can also run the project using the Live Server extension.
+Alternatively, if you use VS Code, launch the project with the **Live Server** extension for automatic reloading during development.
 
 ---
 
@@ -73,11 +78,11 @@ The portfolio website is deployed using **Vercel**.
 
 This project was created to:
 
-- Build an online professional presence.
+- Build a strong online professional presence.
 - Showcase my software development and AI-related projects.
 - Present my technical skills and experience in one place.
 - Make it easier for recruiters and developers to explore my work.
-- Practice frontend development using HTML, CSS, and JavaScript.
+- Strengthen my frontend development skills using HTML, CSS, and JavaScript.
 
 ---
 
@@ -93,9 +98,9 @@ This project was created to:
 
 ## 👨‍💻 About
 
-I am an aspiring **AI Engineer and Full-Stack Developer** interested in building practical software solutions and exploring Artificial Intelligence, Machine Learning, and modern web technologies.
+I am an aspiring **AI Engineer and Full-Stack Developer** passionate about building practical software solutions and exploring Artificial Intelligence, Machine Learning, and modern web technologies.
 
-This portfolio represents my learning journey, projects, and continuous growth as a software developer.
+This portfolio reflects my learning journey, my projects, and my continuous growth as a software developer.
 
 ---
 
