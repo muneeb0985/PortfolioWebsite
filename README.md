@@ -1,15 +1,10 @@
 # 🌐 Personal Portfolio Website
-### Professional Portfolio | Projects, Technical Skills & Development Journey
 
-A modern, responsive, and professionally designed **Personal Portfolio Website** built to showcase my technical expertise, software development projects, professional background, and journey as an aspiring **AI Engineer and Full-Stack Developer**.
-
-The portfolio serves as a centralized platform where recruiters, developers, and technology professionals can explore my projects, discover my technical skills, learn about my interests, and connect with me regarding professional opportunities.
-
-Developed using **HTML5, CSS3, and JavaScript**, the website focuses on clean design, structured content, interactive elements, and accessible navigation. It is deployed on **Vercel**, making my professional profile accessible online.
+### Professional Portfolio | Projects, Technical Skills & Career Journey
 
 <p align="center">
   <a href="https://portfolio-website-kappa-sepia-22.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_Live_Portfolio-Explore_Now-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio"/>
+    <img src="https://img.shields.io/badge/🚀_Explore_Live_Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio"/>
   </a>
 </p>
 
@@ -33,36 +28,38 @@ Developed using **HTML5, CSS3, and JavaScript**, the website focuses on clean de
 - [Key Features](#-key-features)
 - [Technology Stack](#-technology-stack)
 - [Website Sections](#-website-sections)
-- [Project Structure](#-project-structure)
+- [Project Architecture](#-project-architecture)
 - [Getting Started](#-getting-started)
 - [Deployment](#-deployment)
-- [Core Development Concepts](#-core-development-concepts)
+- [Technical Implementation](#-technical-implementation)
 - [Project Objectives](#-project-objectives)
 - [Learning Outcomes](#-learning-outcomes)
-- [Future Improvements](#-future-improvements)
+- [Future Enhancements](#-future-enhancements)
 - [About Me](#-about-me)
 
 ---
 
 ## 📖 Overview
 
-The **Personal Portfolio Website** is a frontend web development project designed to establish a professional online identity and present my technical capabilities in an organized and accessible format.
+The **Personal Portfolio Website** is a professionally designed, responsive frontend application developed to establish an online professional identity and showcase my software development journey.
 
-It brings together my professional introduction, technical skills, development projects, resume, and contact information within a single platform.
+Built using **HTML5, CSS3, and JavaScript**, the portfolio provides a centralized platform where recruiters, developers, and technology enthusiasts can explore my background, technical expertise, software projects, and professional interests.
 
-The website is particularly focused on presenting my work in **Artificial Intelligence, Machine Learning, Computer Vision, and Full-Stack Development**, allowing visitors to understand my technical interests and explore the practical solutions I have developed.
+The website primarily highlights my work and interests in **Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Generative AI, and Full-Stack Development**.
 
-### Project Highlights
+Its main goal is to present technical capabilities and practical development experience through a clean, organized, and user-friendly interface.
+
+### 🎯 Project Highlights
 
 | Component | Description |
 |---|---|
 | Professional Profile | Introduction, background, and career interests |
-| Project Showcase | Presentation of software and AI-related projects |
+| Project Showcase | Collection of software and AI-related projects |
 | Technical Skills | Programming languages, frameworks, and technologies |
-| Resume | Access to professional resume |
+| Resume | Convenient access to professional resume |
 | Contact Section | Communication and professional networking |
-| Responsive Interface | Website layout designed for different screen sizes |
-| Deployment | Public hosting through Vercel |
+| Responsive Design | Adaptable layouts for different screen sizes |
+| Live Deployment | Publicly accessible website hosted on Vercel |
 
 ---
 
@@ -70,75 +67,76 @@ The website is particularly focused on presenting my work in **Artificial Intell
 
 <p align="center">
   <a href="https://portfolio-website-kappa-sepia-22.vercel.app/">
-    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio"/>
+    <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-Explore_Now-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Live Portfolio"/>
   </a>
 </p>
 
-**Live Website:** [https://portfolio-website-kappa-sepia-22.vercel.app/](https://portfolio-website-kappa-sepia-22.vercel.app/)
+**Live Website:**  
+https://portfolio-website-kappa-sepia-22.vercel.app/
 
-Explore the website to learn more about my technical background, projects, skills, and professional interests.
+Explore the portfolio to discover my projects, technical skills, professional background, and development journey.
 
 ---
 
 ## ✨ Key Features
 
-### 👨‍💻 1. Professional Introduction
+### 👨‍💻 1. Professional Profile
 
-A dedicated section presenting my background, professional identity, and interests in software engineering and emerging technologies.
+A dedicated introduction section that communicates my professional identity, technical interests, and career direction.
 
-- Personal introduction and professional overview.
-- Career interests and development journey.
-- Focus areas in AI and software engineering.
-- Professional identity and introduction.
+- Professional introduction and background.
+- Overview of technical interests.
+- Career goals and development journey.
+- Focus on AI and software engineering.
 
 ### 💼 2. Project Showcase
 
-A centralized section highlighting practical software development projects and technical implementations.
+A centralized space for presenting practical software development projects and technical implementations.
 
-- Organized presentation of development projects.
-- Project descriptions and technology information.
-- Demonstration of practical programming experience.
-- Highlights of technical skills demonstrated through projects.
+- Organized project presentation.
+- Project descriptions and technology stacks.
+- Highlights of practical development experience.
+- Overview of technical implementations.
 
 ### 🛠️ 3. Technical Skills
 
-An organized presentation of technical knowledge and development capabilities.
+A structured presentation of technical knowledge and development capabilities.
 
-- Programming languages and development technologies.
+- Programming languages and technologies.
 - Frontend development skills.
-- Artificial Intelligence and Machine Learning interests.
-- Software engineering tools and technologies.
+- AI and Machine Learning interests.
+- Software development tools and frameworks.
 
 ### 📄 4. Resume Access
 
-Provides convenient access to my professional resume.
+Provides visitors with convenient access to my professional resume.
 
-- Resume availability through the portfolio.
+- Accessible resume section.
+- Convenient viewing and downloading.
 - Easy access for recruiters and hiring professionals.
-- Convenient resume viewing and downloading.
 
 ### 📩 5. Contact Section
 
-A dedicated section that makes professional communication easier.
+A dedicated section for professional communication and networking.
 
 - Contact information.
-- Professional networking opportunities.
-- Accessible communication for recruiters and visitors.
+- Professional communication opportunities.
+- Accessible contact details for visitors.
 
 ### 📱 6. Responsive User Interface
 
-A structured website layout designed to provide a consistent browsing experience across different screen sizes.
+A clean and organized interface designed to provide a consistent browsing experience.
 
-- Organized content presentation.
+- Structured content presentation.
 - User-friendly navigation.
-- Responsive styling and layouts.
-- Clean and accessible interface.
+- Responsive layouts and styling.
+- Consistent visual presentation across screen sizes.
 
 ---
 
 ## 🛠️ Technology Stack
 
-The portfolio is developed using core frontend technologies and deployed through Vercel.
+The portfolio uses core frontend technologies for development and Vercel for deployment.
 
 ### Technologies & Tools
 
@@ -153,22 +151,22 @@ The portfolio is developed using core frontend technologies and deployed through
 
 | Technology | Purpose |
 |---|---|
-| **HTML5** | Structures website content and defines individual sections. |
-| **CSS3** | Handles styling, layouts, visual presentation, and responsiveness. |
-| **JavaScript** | Implements interactive functionality and dynamic behavior. |
-| **Vercel** | Provides website hosting and deployment. |
-| **Git & GitHub** | Support source code management and version control. |
+| HTML5 | Structures website content and defines page sections. |
+| CSS3 | Handles styling, layouts, responsiveness, and visual presentation. |
+| JavaScript | Implements interactive functionality and dynamic behavior. |
+| Vercel | Provides website hosting and deployment. |
+| Git | Manages source code changes and version control. |
+| GitHub | Hosts the project repository and source code. |
 
 ### Development Concepts
 
 - Frontend Web Development
-- Semantic HTML Structure
+- Semantic HTML
 - CSS Styling and Layout Design
-- JavaScript Interactivity
+- JavaScript Programming
 - Responsive Web Design
-- Website Navigation
 - User Interface Design
-- Personal Branding
+- Website Navigation
 - Version Control
 - Web Deployment and Hosting
 
@@ -176,7 +174,7 @@ The portfolio is developed using core frontend technologies and deployed through
 
 ## 🏗️ Website Sections
 
-The portfolio is organized into dedicated sections to make professional information easy to discover.
+The portfolio is divided into dedicated sections to make professional information easy to access.
 
 ```text
                  PERSONAL PORTFOLIO
@@ -187,25 +185,25 @@ The portfolio is organized into dedicated sections to make professional informat
        ABOUT ME        PROJECTS        SKILLS
           |              |              |
           v              v              v
-      Professional    Development     Technical
-      Introduction     Showcase       Expertise
+     Professional     Development     Technical
+     Introduction      Showcase       Expertise
                          |
-               +---------+---------+
-               |                   |
-               v                   v
-             RESUME              CONTACT
-               |                   |
-               v                   v
-          Resume Access       Communication
+                 +-------+-------+
+                 |               |
+                 v               v
+               RESUME          CONTACT
+                 |               |
+                 v               v
+            Resume Access   Communication
 ```
 
-Each section serves a specific purpose, allowing visitors to explore my professional profile, technical capabilities, and development experience.
+Each section has a specific purpose, helping visitors understand my professional background, explore my projects, and review my technical capabilities.
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Architecture
 
-The following structure represents the general organization of the project. Actual filenames and directories may vary depending on the implementation.
+The following represents the general project organization. Actual filenames and directories may vary depending on the implementation.
 
 ```text
 personal-portfolio/
@@ -223,12 +221,14 @@ personal-portfolio/
 └── README.md
 ```
 
+### Directory Overview
+
 | File / Directory | Description |
 |---|---|
 | `index.html` | Main website structure and content. |
-| `style.css` | Website styling, layouts, and visual elements. |
+| `style.css` | Styling, layouts, and visual components. |
 | `script.js` | JavaScript functionality and interactions. |
-| `assets/images/` | Website images and visual assets. |
+| `assets/images/` | Images and other visual assets. |
 | `assets/resume/` | Resume and related documents. |
 | `README.md` | Project documentation. |
 
@@ -236,7 +236,7 @@ personal-portfolio/
 
 ## ⚙️ Getting Started
 
-Follow these instructions to download and run the project locally.
+Follow these instructions to run the portfolio locally.
 
 ### Prerequisites
 
@@ -268,7 +268,9 @@ code .
 
 Open the `index.html` file directly in your browser.
 
-Alternatively, install the **Live Server** extension in Visual Studio Code and select **Open with Live Server** for local development.
+Alternatively, install the **Live Server** extension in Visual Studio Code and select **Open with Live Server**.
+
+The website will then be available locally in your browser.
 
 ---
 
@@ -277,7 +279,7 @@ Alternatively, install the **Live Server** extension in Visual Studio Code and s
 The portfolio is deployed using **Vercel**, providing a publicly accessible version of the website.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hosting-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Hosting"/>
+  <img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Deployment"/>
 </p>
 
 ### Deployment Information
@@ -286,37 +288,39 @@ The portfolio is deployed using **Vercel**, providing a publicly accessible vers
 |---|---|
 | Hosting Platform | Vercel |
 | Application Type | Static Frontend Website |
-| Technologies | HTML5, CSS3, JavaScript |
+| Frontend Technologies | HTML5, CSS3, JavaScript |
 | Deployment Status | Live |
-| Website | [Visit Portfolio](https://portfolio-website-kappa-sepia-22.vercel.app/) |
+| Live URL | [Visit Portfolio](https://portfolio-website-kappa-sepia-22.vercel.app/) |
 
-Vercel handles the hosting and deployment process, making the portfolio available online for recruiters, developers, and other visitors.
+Vercel handles the hosting and deployment process, making the portfolio accessible to recruiters, developers, and visitors worldwide.
 
 ---
 
-## 🧠 Core Development Concepts
+## 🧠 Technical Implementation
 
-This project demonstrates practical implementation of several frontend development concepts:
+This project demonstrates the practical application of fundamental frontend development concepts.
 
-- **HTML5 Structure:** Organizing content using structured HTML elements.
-- **CSS3 Styling:** Designing layouts, visual components, and website presentation.
-- **JavaScript Programming:** Adding interactive functionality and dynamic behavior.
-- **Responsive Design:** Creating layouts suitable for different screen sizes.
-- **Website Architecture:** Organizing content into meaningful sections.
-- **User Experience:** Providing clear navigation and accessible information.
-- **Version Control:** Managing project changes using Git and GitHub.
-- **Deployment:** Publishing a frontend application using Vercel.
+| Concept | Implementation |
+|---|---|
+| HTML5 Structure | Organizing website content into meaningful sections. |
+| CSS3 Styling | Creating visual layouts and styling interface elements. |
+| JavaScript | Adding interactive functionality and dynamic behavior. |
+| Responsive Design | Adapting website layouts to different screen sizes. |
+| Website Organization | Structuring content for better navigation. |
+| User Experience | Making professional information easy to explore. |
+| Version Control | Managing development changes through Git. |
+| Deployment | Publishing the website using Vercel. |
 
 ---
 
 ## 🎯 Project Objectives
 
-The main objectives of developing this portfolio are:
+The primary objectives of this project are:
 
 - Establish a professional online presence.
 - Showcase software development and AI-related projects.
 - Present technical skills and professional background.
-- Provide recruiters with convenient access to my work and resume.
+- Provide recruiters with convenient access to projects and resume.
 - Strengthen practical frontend development skills.
 - Understand website deployment and hosting.
 - Create a centralized platform for presenting my development journey.
@@ -326,41 +330,41 @@ The main objectives of developing this portfolio are:
 
 ## 📚 Learning Outcomes
 
-Through this project, I gained practical experience in:
+Developing this portfolio provided practical experience in:
 
-- Developing frontend websites using HTML, CSS, and JavaScript.
+- Building frontend websites using HTML, CSS, and JavaScript.
 - Structuring web pages using semantic HTML.
-- Creating and styling website layouts with CSS.
+- Designing layouts and visual components with CSS.
 - Implementing JavaScript-based functionality.
-- Organizing website content into reusable sections.
-- Presenting software development projects professionally.
-- Building an online professional identity.
+- Organizing website content into meaningful sections.
+- Presenting software projects professionally.
+- Developing an online professional identity.
 - Managing source code using Git and GitHub.
 - Deploying and maintaining a publicly accessible website.
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Enhancements
 
-Potential enhancements to make the portfolio more interactive, informative, and professionally polished:
+The following improvements can further enhance the portfolio:
 
-- [ ] Add advanced animations and interactive UI elements.
+- [ ] Introduce advanced animations and interactive UI elements.
 - [ ] Further improve mobile responsiveness.
 - [ ] Enhance website accessibility.
-- [ ] Add detailed case studies for major development projects.
+- [ ] Add detailed case studies for major projects.
 - [ ] Include additional live project demonstrations.
 - [ ] Add direct GitHub repository links for every project.
 - [ ] Improve SEO and website performance.
 - [ ] Add professional experience and achievements sections.
-- [ ] Introduce a technical blog to share development knowledge.
-- [ ] Add project filtering by technology or category.
+- [ ] Introduce a technical blog for sharing development knowledge.
+- [ ] Implement project filtering by technology or category.
 - [ ] Continuously update the portfolio with new projects and technical skills.
 
 ---
 
 ## 👨‍💻 About Me
 
-I am an aspiring **AI Engineer and Full-Stack Developer** passionate about building practical software solutions, exploring emerging technologies, and solving real-world problems through engineering.
+I am an aspiring **AI Engineer and Full-Stack Developer** with a strong interest in building practical software solutions, exploring emerging technologies, and solving real-world problems through engineering.
 
 My technical interests include:
 
@@ -378,8 +382,14 @@ This portfolio represents my technical interests, development projects, and ongo
 
 ---
 
+## ⭐ Support
+
+If you find this project interesting, consider giving the repository a ⭐ on GitHub.
+
+Your support and feedback are always appreciated!
+
 <p align="center">
-  <strong>⭐ Thanks for Visiting My Portfolio Repository!</strong>
+  <strong>Thanks for Visiting My Portfolio Repository!</strong>
 </p>
 
 <p align="center">
