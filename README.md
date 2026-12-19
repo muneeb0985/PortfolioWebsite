@@ -1,6 +1,6 @@
 # 🌐 Personal Portfolio Website
 
-### Professional Portfolio | Projects, Technical Skills & Career Journey
+### Professional Portfolio | Projects | Technical Skills | Career Journey
 
 <p align="center">
   <a href="https://portfolio-website-kappa-sepia-22.vercel.app/">
@@ -21,60 +21,32 @@
 
 ---
 
-## 📌 Table of Contents
+## 📌 Overview
 
-- [Overview](#-overview)
-- [Live Demo](#-live-demo)
-- [Key Features](#-key-features)
-- [Technology Stack](#-technology-stack)
-- [Website Sections](#-website-sections)
-- [Project Architecture](#-project-architecture)
-- [Getting Started](#-getting-started)
-- [Deployment](#-deployment)
-- [Technical Implementation](#-technical-implementation)
-- [Project Objectives](#-project-objectives)
-- [Learning Outcomes](#-learning-outcomes)
-- [Future Enhancements](#-future-enhancements)
-- [About Me](#-about-me)
+The **Personal Portfolio Website** is a responsive frontend application developed to establish a professional online presence and showcase my software development journey.
 
----
+Built using **HTML5, CSS3, and JavaScript**, the website provides a centralized platform where recruiters, developers, and technology enthusiasts can explore my professional background, technical skills, software projects, and career interests.
 
-## 📖 Overview
+The portfolio highlights my interests in:
 
-The **Personal Portfolio Website** is a professionally designed, responsive frontend application developed to establish an online professional identity and showcase my software development journey.
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Generative AI
+- Full-Stack Development
+- Software Engineering
 
-Built using **HTML5, CSS3, and JavaScript**, the portfolio provides a centralized platform where recruiters, developers, and technology enthusiasts can explore my background, technical expertise, software projects, and professional interests.
-
-The website primarily highlights my work and interests in **Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Generative AI, and Full-Stack Development**.
-
-Its main goal is to present technical capabilities and practical development experience through a clean, organized, and user-friendly interface.
-
-### 🎯 Project Highlights
-
-| Component | Description |
-|---|---|
-| Professional Profile | Introduction, background, and career interests |
-| Project Showcase | Collection of software and AI-related projects |
-| Technical Skills | Programming languages, frameworks, and technologies |
-| Resume | Convenient access to professional resume |
-| Contact Section | Communication and professional networking |
-| Responsive Design | Adaptable layouts for different screen sizes |
-| Live Deployment | Publicly accessible website hosted on Vercel |
-
----
+The primary goal is to present my technical capabilities, practical development experience, and professional interests through a clean, organized, and user-friendly interface.
 
 ## 🌍 Live Demo
 
-<p align="center">
-  <a href="https://portfolio-website-kappa-sepia-22.vercel.app/">
-    <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-Explore_Now-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Live Portfolio"/>
-  </a>
-</p>
+<image-placeholder></image-placeholder>
 
 **Live Website:**  
-https://portfolio-website-kappa-sepia-22.vercel.app/
+[https://portfolio-website-kappa-sepia-22.vercel.app/](https://portfolio-website-kappa-sepia-22.vercel.app/)
 
-Explore the portfolio to discover my projects, technical skills, professional background, and development journey.
+Explore the live portfolio to discover my projects, technical skills, professional background, and development journey.
 
 ---
 
@@ -82,7 +54,7 @@ Explore the portfolio to discover my projects, technical skills, professional ba
 
 ### 👨‍💻 1. Professional Profile
 
-A dedicated introduction section that communicates my professional identity, technical interests, and career direction.
+A dedicated introduction section that communicates my professional identity, background, and technical interests.
 
 - Professional introduction and background.
 - Overview of technical interests.
@@ -91,7 +63,7 @@ A dedicated introduction section that communicates my professional identity, tec
 
 ### 💼 2. Project Showcase
 
-A centralized space for presenting practical software development projects and technical implementations.
+A centralized section for presenting software development projects and practical technical implementations.
 
 - Organized project presentation.
 - Project descriptions and technology stacks.
@@ -111,8 +83,8 @@ A structured presentation of technical knowledge and development capabilities.
 
 Provides visitors with convenient access to my professional resume.
 
-- Accessible resume section.
-- Convenient viewing and downloading.
+- Dedicated resume section.
+- Convenient resume viewing and downloading.
 - Easy access for recruiters and hiring professionals.
 
 ### 📩 5. Contact Section
@@ -136,7 +108,7 @@ A clean and organized interface designed to provide a consistent browsing experi
 
 ## 🛠️ Technology Stack
 
-The portfolio uses core frontend technologies for development and Vercel for deployment.
+The portfolio is developed using core frontend technologies and deployed through Vercel.
 
 ### Technologies & Tools
 
@@ -174,30 +146,30 @@ The portfolio uses core frontend technologies for development and Vercel for dep
 
 ## 🏗️ Website Sections
 
-The portfolio is divided into dedicated sections to make professional information easy to access.
+The portfolio is organized into dedicated sections to make professional information easy to access.
 
 ```text
-                 PERSONAL PORTFOLIO
-                         |
-          +--------------+--------------+
-          |              |              |
-          v              v              v
-       ABOUT ME        PROJECTS        SKILLS
-          |              |              |
-          v              v              v
-     Professional     Development     Technical
-     Introduction      Showcase       Expertise
-                         |
-                 +-------+-------+
-                 |               |
-                 v               v
-               RESUME          CONTACT
-                 |               |
-                 v               v
-            Resume Access   Communication
+                  PERSONAL PORTFOLIO
+                          |
+          +---------------+---------------+
+          |               |               |
+          v               v               v
+       ABOUT ME         PROJECTS         SKILLS
+          |               |               |
+          v               v               v
+     Professional      Development      Technical
+     Introduction       Showcase        Expertise
+                          |
+                  +-------+-------+
+                  |               |
+                  v               v
+                RESUME          CONTACT
+                  |               |
+                  v               v
+             Resume Access   Communication
 ```
 
-Each section has a specific purpose, helping visitors understand my professional background, explore my projects, and review my technical capabilities.
+Each section serves a specific purpose, helping visitors understand my professional background, explore my projects, and review my technical capabilities.
 
 ---
 
@@ -249,13 +221,13 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone YOUR_REPOSITORY_URL
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd <project-folder>
+cd personal-portfolio
 ```
 
 ### 3. Open the Project
@@ -276,7 +248,7 @@ The website will then be available locally in your browser.
 
 ## 🚀 Deployment
 
-The portfolio is deployed using **Vercel**, providing a publicly accessible version of the website.
+The portfolio is deployed using **Vercel**, making it publicly accessible.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Deployment"/>
@@ -292,7 +264,7 @@ The portfolio is deployed using **Vercel**, providing a publicly accessible vers
 | Deployment Status | Live |
 | Live URL | [Visit Portfolio](https://portfolio-website-kappa-sepia-22.vercel.app/) |
 
-Vercel handles the hosting and deployment process, making the portfolio accessible to recruiters, developers, and visitors worldwide.
+Vercel handles website hosting and deployment, allowing recruiters, developers, and visitors to access the portfolio online.
 
 ---
 
@@ -306,7 +278,7 @@ This project demonstrates the practical application of fundamental frontend deve
 | CSS3 Styling | Creating visual layouts and styling interface elements. |
 | JavaScript | Adding interactive functionality and dynamic behavior. |
 | Responsive Design | Adapting website layouts to different screen sizes. |
-| Website Organization | Structuring content for better navigation. |
+| Website Organization | Structuring content for easier navigation. |
 | User Experience | Making professional information easy to explore. |
 | Version Control | Managing development changes through Git. |
 | Deployment | Publishing the website using Vercel. |
@@ -389,9 +361,9 @@ If you find this project interesting, consider giving the repository a ⭐ on Gi
 Your support and feedback are always appreciated!
 
 <p align="center">
-  <strong>Thanks for Visiting My Portfolio Repository!</strong>
+  <strong>Thanks for Visiting My Portfolio Repository! 🚀</strong>
 </p>
 
 <p align="center">
-  <em>Keep Learning. Keep Building. Keep Innovating. 🚀</em>
+  <em>Keep Learning. Keep Building. Keep Innovating.</em>
 </p>
