@@ -1,37 +1,30 @@
+
+
 # 🌐 Personal Portfolio Website
 
 ### Professional Portfolio | Projects | Technical Skills | Career Journey
 
-\<p align="center">
-&#x20; \<a href="[https://portfolio-website-kappa-sepia-22.vercel.app/](https://portfolio-website-kappa-sepia-22.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_Explore_Live_Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/🚀_Explore_Live_Portfolio-Visit_Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Portfolio"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://portfolio-website-kappa-sepia-22.vercel.app/](https://portfolio-website-kappa-sepia-22.vercel.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Explore_Live_Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/🚀_Explore_Live_Portfolio-Visit_Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Explore Live Portfolio"/>   \</a> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Vercel"/>
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>   \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Vercel"/> \</p>
 
-\<p align="center">
-&#x20; \<strong>Personal Branding • Project Showcase • Technical Expertise • Professional Growth\</strong>
-\</p>
+\<p align="center">   \<strong>Personal Branding • Project Showcase • Technical Expertise • Professional Growth\</strong> \</p>
 
 ---
 
 ## 📌 Overview
 
-The **Personal Portfolio Website** is a responsive frontend application built with HTML5, CSS3, and JavaScript. It provides a professional online presence where visitors can explore my software development projects, technical skills, professional background, and career interests.
+The **Personal Portfolio Website** is a responsive frontend application developed using HTML5, CSS3, and JavaScript. It serves as my professional online presence, bringing together my technical background, software development projects, skills, and career interests in one place.
 
-The portfolio focuses on my interests in:
+The portfolio reflects my interests in:
 
 - Artificial Intelligence and Machine Learning
 - Deep Learning and Computer Vision
 - Generative AI
 - Full-Stack Development
 - Software Engineering
+
+It is designed to provide visitors with an organized way to explore my work and professional background.
 
 ---
 
@@ -52,17 +45,17 @@ The portfolio focuses on my interests in:
 | Feature                   | Description                                                                      |
 | ------------------------- | -------------------------------------------------------------------------------- |
 | Professional Introduction | Presents my background, technical interests, and career direction.               |
-| Project Showcase          | Displays software development projects with their descriptions and technologies. |
-| Technical Skills          | Highlights programming languages, development tools, and technical expertise.    |
-| Resume Access             | Provides access to my professional resume for recruiters and visitors.           |
-| Contact Section           | Offers a way to connect for professional communication and networking.           |
+| Project Showcase          | Displays software projects, descriptions, and technologies used.                 |
+| Technical Skills          | Highlights programming languages, development tools, and technical capabilities. |
+| Resume Access             | Provides access to my professional resume.                                       |
+| Contact Section           | Allows visitors to connect for professional communication.                       |
 | Responsive Interface      | Adapts the website layout to different screen sizes.                             |
 
 ---
 
 ## 🛠️ Technology Stack
 
-\<p>
+\<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>
 &#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>
 &#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
@@ -152,9 +145,11 @@ personal-portfolio/
 
 ## ⚙️ Getting Started
 
-Follow these steps to run the portfolio on your local machine.
+Follow these instructions to run the project locally.
 
 ### Prerequisites
+
+Make sure you have the following installed:
 
 - [Git](https://git-scm.com/)
 - [Visual Studio Code](https://code.visualstudio.com/) or another code editor.
