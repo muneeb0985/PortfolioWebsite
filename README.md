@@ -1,5 +1,3 @@
-
-
 # 🌐 Personal Portfolio Website
 
 ### Professional Portfolio | Projects | Technical Skills | Career Journey
