@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <strong>Personal Branding • Project Showcase • Technical Expertise • Professional Growth</strong>
+  <strong>Personal Branding • Project Showcase • Technical Skills • Professional Growth</strong>
 </p>
 
 ---
 
 ## 📌 Overview
 
-The **Personal Portfolio Website** is a responsive frontend application built using HTML5, CSS3, and JavaScript. It provides a central platform to showcase my professional background, technical skills, software development projects, and career interests.
+The **Personal Portfolio Website** is a responsive frontend application developed using HTML5, CSS3, and JavaScript. It provides a central platform to showcase my professional background, technical skills, software development projects, and career interests.
 
-The website is designed to present my technical journey in a professional and organized way, allowing visitors, recruiters, and potential collaborators to explore my work and experience.
+The website is designed to present my technical journey in a professional and organized way. It allows recruiters, visitors, and potential collaborators to explore my projects, understand my technical abilities, and learn more about my career goals.
 
 My primary areas of interest include:
 
@@ -45,7 +45,7 @@ My primary areas of interest include:
   </a>
 </p>
 
-**Live Website:** [Explore My Portfolio](https://portfolio-website-kappa-sepia-22.vercel.app/)
+**Live Website:** https://portfolio-website-kappa-sepia-22.vercel.app/
 
 ---
 
@@ -53,11 +53,11 @@ My primary areas of interest include:
 
 | Feature | Description |
 |---|---|
-| Professional Introduction | Introduces my background, technical interests, and career goals. |
-| Project Showcase | Presents software development projects with their descriptions and technologies. |
+| Professional Introduction | Presents my background, technical interests, and career goals. |
+| Project Showcase | Displays software development projects with descriptions and technologies used. |
 | Technical Skills | Highlights programming languages, frameworks, and development tools. |
 | Resume Access | Provides visitors with access to my professional resume. |
-| Contact Section | Offers a way to connect for professional opportunities and collaboration. |
+| Contact Section | Provides a way to connect for professional opportunities and collaboration. |
 | Responsive Design | Adapts the website layout to different screen sizes and devices. |
 | Professional Presentation | Organizes personal and technical information in one place. |
 
@@ -106,7 +106,7 @@ My primary areas of interest include:
 
 ## 🏗️ Website Structure
 
-The portfolio organizes professional information into different sections.
+The portfolio organizes professional information into different sections, making it easier for visitors to explore my background and work.
 
 ```text
                  PERSONAL PORTFOLIO
@@ -131,7 +131,7 @@ The portfolio organizes professional information into different sections.
 
 ---
 
-## 📂 Project Architecture
+## 📂 Project Structure
 
 The following structure represents the expected organization of the project files. Actual filenames and directories may vary depending on the implementation.
 
@@ -166,7 +166,7 @@ Follow these steps to download and run the project on your local machine.
 
 ### Prerequisites
 
-Make sure you have the following tools installed:
+Make sure you have the following installed:
 
 - [Git](https://git-scm.com/)
 - [Visual Studio Code](https://code.visualstudio.com/) or another code editor.
@@ -227,7 +227,7 @@ The portfolio website is deployed using **Vercel**, making it publicly accessibl
 
 ## 🧠 Technical Implementation
 
-The project demonstrates practical implementation of fundamental frontend development concepts.
+The project demonstrates the practical use of fundamental frontend development concepts.
 
 | Concept | Implementation |
 |---|---|
@@ -286,7 +286,7 @@ The following improvements are planned for future versions of the portfolio:
 
 ## 👨‍💻 About Me
 
-I am an aspiring **AI Engineer and Full-Stack Developer** with an interest in building practical software solutions and exploring emerging technologies.
+I am an aspiring **AI Engineer and Full-Stack Developer** interested in building practical software solutions and exploring emerging technologies.
 
 My technical interests include:
 
